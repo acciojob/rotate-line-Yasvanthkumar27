@@ -1,1 +1,16 @@
 /*  your css code here. If applicable */
+/* Line appearance & position */
+#line {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 2px;
+  background-color: #000000; /* black */
+
+  /* rotate around its center */
+  transform-origin: center center;
+
+  /* start as a horizontal line centered on screen */
+  transform: translate(-50%, -50%) rotate(0deg);
+}
